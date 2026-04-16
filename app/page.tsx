@@ -18,7 +18,7 @@ export default function Home() {
       <h1 className="text-2xl font-bold">Text Counter</h1>
 
       <textarea
-        className="w-full max-w-xl p-4 border rounded-lg"
+	className="w-full max-w-xl p-4 border rounded-lg focus:outline-none focus:ring-2 focus:ring-black"
         rows={6}
         placeholder="ここに入力..."
         value={text}
